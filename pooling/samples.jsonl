@@ -1,0 +1,200 @@
+{"mode": "fresh", "trial": 0, "call": 0, "profile": "rw", "seen": "--+", "ms": 182.44, "setup_ms": 0}
+{"mode": "fresh", "trial": 0, "call": 1, "profile": "ro", "seen": "-W-", "ms": 197.268, "setup_ms": 0}
+{"mode": "fresh", "trial": 0, "call": 2, "profile": "rw", "seen": "-W+", "ms": 153.862, "setup_ms": 0}
+{"mode": "fresh", "trial": 0, "call": 3, "profile": "ro", "seen": "-W-", "ms": 172.181, "setup_ms": 0}
+{"mode": "fresh", "trial": 0, "total_ms": 706.154}
+{"mode": "pool", "trial": 0, "call": 0, "profile": "rw", "seen": "--+", "ms": 89.279, "setup_ms": 118.42}
+{"mode": "pool", "trial": 0, "call": 1, "profile": "ro", "seen": "-W-", "ms": 96.638, "setup_ms": 224.521}
+{"mode": "pool", "trial": 0, "call": 2, "profile": "rw", "seen": "TW+", "ms": 83.199, "setup_ms": 0}
+{"mode": "pool", "trial": 0, "call": 3, "profile": "ro", "seen": "-W-", "ms": 65.097, "setup_ms": 0}
+{"mode": "pool", "trial": 0, "total_ms": 764.172}
+{"mode": "bash", "trial": 0, "call": 0, "profile": "rw", "seen": "--+", "ms": 39.261, "setup_ms": 64.592}
+{"mode": "bash", "trial": 0, "call": 1, "profile": "ro", "seen": "TW+", "ms": 79.925, "setup_ms": 0}
+{"mode": "bash", "trial": 0, "call": 2, "profile": "rw", "seen": "TW+", "ms": 102.631, "setup_ms": 0}
+{"mode": "bash", "trial": 0, "call": 3, "profile": "ro", "seen": "TW+", "ms": 48.805, "setup_ms": 0}
+{"mode": "bash", "trial": 0, "total_ms": 353.416}
+{"mode": "single", "trial": 0, "call": 0, "profile": "rw", "seen": "--+", "ms": 50.561, "setup_ms": 119.068}
+{"mode": "single", "trial": 0, "call": 1, "profile": "ro", "seen": "-W-", "ms": 53.153, "setup_ms": 130.75}
+{"mode": "single", "trial": 0, "call": 2, "profile": "rw", "seen": "-W+", "ms": 57.396, "setup_ms": 174.727}
+{"mode": "single", "trial": 0, "call": 3, "profile": "ro", "seen": "-W-", "ms": 50.612, "setup_ms": 123.599}
+{"mode": "single", "trial": 0, "total_ms": 880.808}
+{"mode": "pool", "trial": 1, "call": 0, "profile": "rw", "seen": "--+", "ms": 74.218, "setup_ms": 116.939}
+{"mode": "pool", "trial": 1, "call": 1, "profile": "ro", "seen": "-W-", "ms": 46.287, "setup_ms": 119.477}
+{"mode": "pool", "trial": 1, "call": 2, "profile": "rw", "seen": "TW+", "ms": 62.494, "setup_ms": 0}
+{"mode": "pool", "trial": 1, "call": 3, "profile": "ro", "seen": "-W-", "ms": 49.053, "setup_ms": 0}
+{"mode": "pool", "trial": 1, "total_ms": 513.32}
+{"mode": "bash", "trial": 1, "call": 0, "profile": "rw", "seen": "--+", "ms": 41.849, "setup_ms": 125.528}
+{"mode": "bash", "trial": 1, "call": 1, "profile": "ro", "seen": "TW+", "ms": 26.723, "setup_ms": 0}
+{"mode": "bash", "trial": 1, "call": 2, "profile": "rw", "seen": "TW+", "ms": 27.524, "setup_ms": 0}
+{"mode": "bash", "trial": 1, "call": 3, "profile": "ro", "seen": "TW+", "ms": 38.654, "setup_ms": 0}
+{"mode": "bash", "trial": 1, "total_ms": 295.174}
+{"mode": "single", "trial": 1, "call": 0, "profile": "rw", "seen": "--+", "ms": 42.22, "setup_ms": 117.278}
+{"mode": "single", "trial": 1, "call": 1, "profile": "ro", "seen": "-W-", "ms": 51.599, "setup_ms": 65.591}
+{"mode": "single", "trial": 1, "call": 2, "profile": "rw", "seen": "-W+", "ms": 32.563, "setup_ms": 64.785}
+{"mode": "single", "trial": 1, "call": 3, "profile": "ro", "seen": "-W-", "ms": 35.783, "setup_ms": 65.868}
+{"mode": "single", "trial": 1, "total_ms": 542.02}
+{"mode": "fresh", "trial": 1, "call": 0, "profile": "rw", "seen": "--+", "ms": 79.994, "setup_ms": 0}
+{"mode": "fresh", "trial": 1, "call": 1, "profile": "ro", "seen": "-W-", "ms": 109.383, "setup_ms": 0}
+{"mode": "fresh", "trial": 1, "call": 2, "profile": "rw", "seen": "-W+", "ms": 115.635, "setup_ms": 0}
+{"mode": "fresh", "trial": 1, "call": 3, "profile": "ro", "seen": "-W-", "ms": 89.044, "setup_ms": 0}
+{"mode": "fresh", "trial": 1, "total_ms": 394.61}
+{"mode": "bash", "trial": 2, "call": 0, "profile": "rw", "seen": "--+", "ms": 65.157, "setup_ms": 117.664}
+{"mode": "bash", "trial": 2, "call": 1, "profile": "ro", "seen": "TW+", "ms": 49.978, "setup_ms": 0}
+{"mode": "bash", "trial": 2, "call": 2, "profile": "rw", "seen": "TW+", "ms": 44.299, "setup_ms": 0}
+{"mode": "bash", "trial": 2, "call": 3, "profile": "ro", "seen": "TW+", "ms": 37.885, "setup_ms": 0}
+{"mode": "bash", "trial": 2, "total_ms": 334.74}
+{"mode": "single", "trial": 2, "call": 0, "profile": "rw", "seen": "--+", "ms": 40.794, "setup_ms": 67.079}
+{"mode": "single", "trial": 2, "call": 1, "profile": "ro", "seen": "-W-", "ms": 59.047, "setup_ms": 72.234}
+{"mode": "single", "trial": 2, "call": 2, "profile": "rw", "seen": "-W+", "ms": 84.647, "setup_ms": 116.811}
+{"mode": "single", "trial": 2, "call": 3, "profile": "ro", "seen": "-W-", "ms": 58.681, "setup_ms": 166.474}
+{"mode": "single", "trial": 2, "total_ms": 835.24}
+{"mode": "fresh", "trial": 2, "call": 0, "profile": "rw", "seen": "--+", "ms": 160.63, "setup_ms": 0}
+{"mode": "fresh", "trial": 2, "call": 1, "profile": "ro", "seen": "-W-", "ms": 154.914, "setup_ms": 0}
+{"mode": "fresh", "trial": 2, "call": 2, "profile": "rw", "seen": "-W+", "ms": 196.757, "setup_ms": 0}
+{"mode": "fresh", "trial": 2, "call": 3, "profile": "ro", "seen": "-W-", "ms": 175.947, "setup_ms": 0}
+{"mode": "fresh", "trial": 2, "total_ms": 688.739}
+{"mode": "pool", "trial": 2, "call": 0, "profile": "rw", "seen": "--+", "ms": 40.057, "setup_ms": 121.497}
+{"mode": "pool", "trial": 2, "call": 1, "profile": "ro", "seen": "-W-", "ms": 39.283, "setup_ms": 65.753}
+{"mode": "pool", "trial": 2, "call": 2, "profile": "rw", "seen": "TW+", "ms": 49.898, "setup_ms": 0}
+{"mode": "pool", "trial": 2, "call": 3, "profile": "ro", "seen": "-W-", "ms": 34.828, "setup_ms": 0}
+{"mode": "pool", "trial": 2, "total_ms": 417.159}
+{"mode": "single", "trial": 3, "call": 0, "profile": "rw", "seen": "--+", "ms": 45.751, "setup_ms": 114.812}
+{"mode": "single", "trial": 3, "call": 1, "profile": "ro", "seen": "-W-", "ms": 37.29, "setup_ms": 64.774}
+{"mode": "single", "trial": 3, "call": 2, "profile": "rw", "seen": "-W+", "ms": 61.457, "setup_ms": 115.422}
+{"mode": "single", "trial": 3, "call": 3, "profile": "ro", "seen": "-W-", "ms": 56.034, "setup_ms": 116.811}
+{"mode": "single", "trial": 3, "total_ms": 701.34}
+{"mode": "fresh", "trial": 3, "call": 0, "profile": "rw", "seen": "--+", "ms": 80.166, "setup_ms": 0}
+{"mode": "fresh", "trial": 3, "call": 1, "profile": "ro", "seen": "-W-", "ms": 107.85, "setup_ms": 0}
+{"mode": "fresh", "trial": 3, "call": 2, "profile": "rw", "seen": "-W+", "ms": 96.889, "setup_ms": 0}
+{"mode": "fresh", "trial": 3, "call": 3, "profile": "ro", "seen": "-W-", "ms": 117.502, "setup_ms": 0}
+{"mode": "fresh", "trial": 3, "total_ms": 402.923}
+{"mode": "pool", "trial": 3, "call": 0, "profile": "rw", "seen": "--+", "ms": 36.86, "setup_ms": 115.027}
+{"mode": "pool", "trial": 3, "call": 1, "profile": "ro", "seen": "-W-", "ms": 32.069, "setup_ms": 65.685}
+{"mode": "pool", "trial": 3, "call": 2, "profile": "rw", "seen": "TW+", "ms": 27.351, "setup_ms": 0}
+{"mode": "pool", "trial": 3, "call": 3, "profile": "ro", "seen": "-W-", "ms": 36.85, "setup_ms": 0}
+{"mode": "pool", "trial": 3, "total_ms": 347.757}
+{"mode": "bash", "trial": 3, "call": 0, "profile": "rw", "seen": "--+", "ms": 56.384, "setup_ms": 65.632}
+{"mode": "bash", "trial": 3, "call": 1, "profile": "ro", "seen": "TW+", "ms": 41.136, "setup_ms": 0}
+{"mode": "bash", "trial": 3, "call": 2, "profile": "rw", "seen": "TW+", "ms": 28.726, "setup_ms": 0}
+{"mode": "bash", "trial": 3, "call": 3, "profile": "ro", "seen": "TW+", "ms": 28.112, "setup_ms": 0}
+{"mode": "bash", "trial": 3, "total_ms": 252.14}
+{"mode": "fresh", "trial": 4, "call": 0, "profile": "rw", "seen": "--+", "ms": 123.85, "setup_ms": 0}
+{"mode": "fresh", "trial": 4, "call": 1, "profile": "ro", "seen": "-W-", "ms": 110.841, "setup_ms": 0}
+{"mode": "fresh", "trial": 4, "call": 2, "profile": "rw", "seen": "-W+", "ms": 80.97, "setup_ms": 0}
+{"mode": "fresh", "trial": 4, "call": 3, "profile": "ro", "seen": "-W-", "ms": 88.466, "setup_ms": 0}
+{"mode": "fresh", "trial": 4, "total_ms": 404.44}
+{"mode": "pool", "trial": 4, "call": 0, "profile": "rw", "seen": "--+", "ms": 36.168, "setup_ms": 65.04}
+{"mode": "pool", "trial": 4, "call": 1, "profile": "ro", "seen": "-W-", "ms": 35.067, "setup_ms": 66.851}
+{"mode": "pool", "trial": 4, "call": 2, "profile": "rw", "seen": "TW+", "ms": 28.688, "setup_ms": 0}
+{"mode": "pool", "trial": 4, "call": 3, "profile": "ro", "seen": "-W-", "ms": 40.965, "setup_ms": 0}
+{"mode": "pool", "trial": 4, "total_ms": 308.016}
+{"mode": "bash", "trial": 4, "call": 0, "profile": "rw", "seen": "--+", "ms": 40.533, "setup_ms": 65.753}
+{"mode": "bash", "trial": 4, "call": 1, "profile": "ro", "seen": "TW+", "ms": 29.09, "setup_ms": 0}
+{"mode": "bash", "trial": 4, "call": 2, "profile": "rw", "seen": "TW+", "ms": 27.273, "setup_ms": 0}
+{"mode": "bash", "trial": 4, "call": 3, "profile": "ro", "seen": "TW+", "ms": 35.284, "setup_ms": 0}
+{"mode": "bash", "trial": 4, "total_ms": 215.365}
+{"mode": "single", "trial": 4, "call": 0, "profile": "rw", "seen": "--+", "ms": 90.166, "setup_ms": 68.653}
+{"mode": "single", "trial": 4, "call": 1, "profile": "ro", "seen": "-W-", "ms": 49.833, "setup_ms": 121.268}
+{"mode": "single", "trial": 4, "call": 2, "profile": "rw", "seen": "-W+", "ms": 36.51, "setup_ms": 120.88}
+{"mode": "single", "trial": 4, "call": 3, "profile": "ro", "seen": "-W-", "ms": 35.407, "setup_ms": 65.336}
+{"mode": "single", "trial": 4, "total_ms": 670.214}
+{"mode": "pool", "trial": 5, "call": 0, "profile": "rw", "seen": "--+", "ms": 37.037, "setup_ms": 66.503}
+{"mode": "pool", "trial": 5, "call": 1, "profile": "ro", "seen": "-W-", "ms": 35.864, "setup_ms": 117.022}
+{"mode": "pool", "trial": 5, "call": 2, "profile": "rw", "seen": "TW+", "ms": 27.498, "setup_ms": 0}
+{"mode": "pool", "trial": 5, "call": 3, "profile": "ro", "seen": "-W-", "ms": 27.824, "setup_ms": 0}
+{"mode": "pool", "trial": 5, "total_ms": 344.753}
+{"mode": "bash", "trial": 5, "call": 0, "profile": "rw", "seen": "--+", "ms": 62.801, "setup_ms": 65.713}
+{"mode": "bash", "trial": 5, "call": 1, "profile": "ro", "seen": "TW+", "ms": 45.315, "setup_ms": 0}
+{"mode": "bash", "trial": 5, "call": 2, "profile": "rw", "seen": "TW+", "ms": 43.718, "setup_ms": 0}
+{"mode": "bash", "trial": 5, "call": 3, "profile": "ro", "seen": "TW+", "ms": 28.067, "setup_ms": 0}
+{"mode": "bash", "trial": 5, "total_ms": 278.962}
+{"mode": "single", "trial": 5, "call": 0, "profile": "rw", "seen": "--+", "ms": 54.114, "setup_ms": 115.985}
+{"mode": "single", "trial": 5, "call": 1, "profile": "ro", "seen": "-W-", "ms": 37.34, "setup_ms": 64.873}
+{"mode": "single", "trial": 5, "call": 2, "profile": "rw", "seen": "-W+", "ms": 41.718, "setup_ms": 65.904}
+{"mode": "single", "trial": 5, "call": 3, "profile": "ro", "seen": "-W-", "ms": 40.562, "setup_ms": 115.642}
+{"mode": "single", "trial": 5, "total_ms": 622.798}
+{"mode": "fresh", "trial": 5, "call": 0, "profile": "rw", "seen": "--+", "ms": 143.86, "setup_ms": 0}
+{"mode": "fresh", "trial": 5, "call": 1, "profile": "ro", "seen": "-W-", "ms": 137.822, "setup_ms": 0}
+{"mode": "fresh", "trial": 5, "call": 2, "profile": "rw", "seen": "-W+", "ms": 120.752, "setup_ms": 0}
+{"mode": "fresh", "trial": 5, "call": 3, "profile": "ro", "seen": "-W-", "ms": 121.977, "setup_ms": 0}
+{"mode": "fresh", "trial": 5, "total_ms": 524.727}
+{"mode": "bash", "trial": 6, "call": 0, "profile": "rw", "seen": "--+", "ms": 56.705, "setup_ms": 68.836}
+{"mode": "bash", "trial": 6, "call": 1, "profile": "ro", "seen": "TW+", "ms": 44.715, "setup_ms": 0}
+{"mode": "bash", "trial": 6, "call": 2, "profile": "rw", "seen": "TW+", "ms": 44.917, "setup_ms": 0}
+{"mode": "bash", "trial": 6, "call": 3, "profile": "ro", "seen": "TW+", "ms": 38.895, "setup_ms": 0}
+{"mode": "bash", "trial": 6, "total_ms": 290.404}
+{"mode": "single", "trial": 6, "call": 0, "profile": "rw", "seen": "--+", "ms": 80.449, "setup_ms": 115.367}
+{"mode": "single", "trial": 6, "call": 1, "profile": "ro", "seen": "-W-", "ms": 54.931, "setup_ms": 118.457}
+{"mode": "single", "trial": 6, "call": 2, "profile": "rw", "seen": "-W+", "ms": 53.955, "setup_ms": 119.03}
+{"mode": "single", "trial": 6, "call": 3, "profile": "ro", "seen": "-W-", "ms": 58.316, "setup_ms": 116.371}
+{"mode": "single", "trial": 6, "total_ms": 816.109}
+{"mode": "fresh", "trial": 6, "call": 0, "profile": "rw", "seen": "--+", "ms": 126.038, "setup_ms": 0}
+{"mode": "fresh", "trial": 6, "call": 1, "profile": "ro", "seen": "-W-", "ms": 115.541, "setup_ms": 0}
+{"mode": "fresh", "trial": 6, "call": 2, "profile": "rw", "seen": "-W+", "ms": 130.64, "setup_ms": 0}
+{"mode": "fresh", "trial": 6, "call": 3, "profile": "ro", "seen": "-W-", "ms": 115.018, "setup_ms": 0}
+{"mode": "fresh", "trial": 6, "total_ms": 487.718}
+{"mode": "pool", "trial": 6, "call": 0, "profile": "rw", "seen": "--+", "ms": 42.478, "setup_ms": 115.259}
+{"mode": "pool", "trial": 6, "call": 1, "profile": "ro", "seen": "-W-", "ms": 39.345, "setup_ms": 116.112}
+{"mode": "pool", "trial": 6, "call": 2, "profile": "rw", "seen": "TW+", "ms": 30.423, "setup_ms": 0}
+{"mode": "pool", "trial": 6, "call": 3, "profile": "ro", "seen": "-W-", "ms": 31.966, "setup_ms": 0}
+{"mode": "pool", "trial": 6, "total_ms": 424.755}
+{"mode": "single", "trial": 7, "call": 0, "profile": "rw", "seen": "--+", "ms": 38.174, "setup_ms": 114.826}
+{"mode": "single", "trial": 7, "call": 1, "profile": "ro", "seen": "-W-", "ms": 35.097, "setup_ms": 65.296}
+{"mode": "single", "trial": 7, "call": 2, "profile": "rw", "seen": "-W+", "ms": 37.632, "setup_ms": 66.92}
+{"mode": "single", "trial": 7, "call": 3, "profile": "ro", "seen": "-W-", "ms": 40.82, "setup_ms": 116.737}
+{"mode": "single", "trial": 7, "total_ms": 582.141}
+{"mode": "fresh", "trial": 7, "call": 0, "profile": "rw", "seen": "--+", "ms": 89.276, "setup_ms": 0}
+{"mode": "fresh", "trial": 7, "call": 1, "profile": "ro", "seen": "-W-", "ms": 82.376, "setup_ms": 0}
+{"mode": "fresh", "trial": 7, "call": 2, "profile": "rw", "seen": "-W+", "ms": 99.803, "setup_ms": 0}
+{"mode": "fresh", "trial": 7, "call": 3, "profile": "ro", "seen": "-W-", "ms": 116.931, "setup_ms": 0}
+{"mode": "fresh", "trial": 7, "total_ms": 388.691}
+{"mode": "pool", "trial": 7, "call": 0, "profile": "rw", "seen": "--+", "ms": 35.149, "setup_ms": 65.054}
+{"mode": "pool", "trial": 7, "call": 1, "profile": "ro", "seen": "-W-", "ms": 48.156, "setup_ms": 65.912}
+{"mode": "pool", "trial": 7, "call": 2, "profile": "rw", "seen": "TW+", "ms": 34.008, "setup_ms": 0}
+{"mode": "pool", "trial": 7, "call": 3, "profile": "ro", "seen": "-W-", "ms": 32.989, "setup_ms": 0}
+{"mode": "pool", "trial": 7, "total_ms": 313.406}
+{"mode": "bash", "trial": 7, "call": 0, "profile": "rw", "seen": "--+", "ms": 59.595, "setup_ms": 114.932}
+{"mode": "bash", "trial": 7, "call": 1, "profile": "ro", "seen": "TW+", "ms": 39.761, "setup_ms": 0}
+{"mode": "bash", "trial": 7, "call": 2, "profile": "rw", "seen": "TW+", "ms": 34.813, "setup_ms": 0}
+{"mode": "bash", "trial": 7, "call": 3, "profile": "ro", "seen": "TW+", "ms": 44.697, "setup_ms": 0}
+{"mode": "bash", "trial": 7, "total_ms": 310.845}
+{"mode": "fresh", "trial": 8, "call": 0, "profile": "rw", "seen": "--+", "ms": 114.767, "setup_ms": 0}
+{"mode": "fresh", "trial": 8, "call": 1, "profile": "ro", "seen": "-W-", "ms": 72.127, "setup_ms": 0}
+{"mode": "fresh", "trial": 8, "call": 2, "profile": "rw", "seen": "-W+", "ms": 94.485, "setup_ms": 0}
+{"mode": "fresh", "trial": 8, "call": 3, "profile": "ro", "seen": "-W-", "ms": 68.211, "setup_ms": 0}
+{"mode": "fresh", "trial": 8, "total_ms": 349.911}
+{"mode": "pool", "trial": 8, "call": 0, "profile": "rw", "seen": "--+", "ms": 36.169, "setup_ms": 66.602}
+{"mode": "pool", "trial": 8, "call": 1, "profile": "ro", "seen": "-W-", "ms": 33.507, "setup_ms": 64.279}
+{"mode": "pool", "trial": 8, "call": 2, "profile": "rw", "seen": "TW+", "ms": 27.903, "setup_ms": 0}
+{"mode": "pool", "trial": 8, "call": 3, "profile": "ro", "seen": "-W-", "ms": 30.603, "setup_ms": 0}
+{"mode": "pool", "trial": 8, "total_ms": 291.977}
+{"mode": "bash", "trial": 8, "call": 0, "profile": "rw", "seen": "--+", "ms": 38.433, "setup_ms": 115.31}
+{"mode": "bash", "trial": 8, "call": 1, "profile": "ro", "seen": "TW+", "ms": 25.313, "setup_ms": 0}
+{"mode": "bash", "trial": 8, "call": 2, "profile": "rw", "seen": "TW+", "ms": 28.619, "setup_ms": 0}
+{"mode": "bash", "trial": 8, "call": 3, "profile": "ro", "seen": "TW+", "ms": 29.094, "setup_ms": 0}
+{"mode": "bash", "trial": 8, "total_ms": 253.071}
+{"mode": "single", "trial": 8, "call": 0, "profile": "rw", "seen": "--+", "ms": 37.886, "setup_ms": 65.405}
+{"mode": "single", "trial": 8, "call": 1, "profile": "ro", "seen": "-W-", "ms": 51.026, "setup_ms": 65.22}
+{"mode": "single", "trial": 8, "call": 2, "profile": "rw", "seen": "-W+", "ms": 35.766, "setup_ms": 64.38}
+{"mode": "single", "trial": 8, "call": 3, "profile": "ro", "seen": "-W-", "ms": 35.045, "setup_ms": 114.53}
+{"mode": "single", "trial": 8, "total_ms": 571.016}
+{"mode": "pool", "trial": 9, "call": 0, "profile": "rw", "seen": "--+", "ms": 45.935, "setup_ms": 116.284}
+{"mode": "pool", "trial": 9, "call": 1, "profile": "ro", "seen": "-W-", "ms": 132.523, "setup_ms": 118.078}
+{"mode": "pool", "trial": 9, "call": 2, "profile": "rw", "seen": "TW+", "ms": 67.597, "setup_ms": 0}
+{"mode": "pool", "trial": 9, "call": 3, "profile": "ro", "seen": "-W-", "ms": 110.668, "setup_ms": 0}
+{"mode": "pool", "trial": 9, "total_ms": 683.692}
+{"mode": "bash", "trial": 9, "call": 0, "profile": "rw", "seen": "--+", "ms": 79.879, "setup_ms": 171.082}
+{"mode": "bash", "trial": 9, "call": 1, "profile": "ro", "seen": "TW+", "ms": 61.738, "setup_ms": 0}
+{"mode": "bash", "trial": 9, "call": 2, "profile": "rw", "seen": "TW+", "ms": 39.598, "setup_ms": 0}
+{"mode": "bash", "trial": 9, "call": 3, "profile": "ro", "seen": "TW+", "ms": 47.501, "setup_ms": 0}
+{"mode": "bash", "trial": 9, "total_ms": 431.85}
+{"mode": "single", "trial": 9, "call": 0, "profile": "rw", "seen": "--+", "ms": 75.736, "setup_ms": 167.107}
+{"mode": "single", "trial": 9, "call": 1, "profile": "ro", "seen": "-W-", "ms": 100.669, "setup_ms": 168.039}
+{"mode": "single", "trial": 9, "call": 2, "profile": "rw", "seen": "-W+", "ms": 84.024, "setup_ms": 123.524}
+{"mode": "single", "trial": 9, "call": 3, "profile": "ro", "seen": "-W-", "ms": 83.425, "setup_ms": 114.621}
+{"mode": "single", "trial": 9, "total_ms": 1051.627}
+{"mode": "fresh", "trial": 9, "call": 0, "profile": "rw", "seen": "--+", "ms": 161.064, "setup_ms": 0}
+{"mode": "fresh", "trial": 9, "call": 1, "profile": "ro", "seen": "-W-", "ms": 116.217, "setup_ms": 0}
+{"mode": "fresh", "trial": 9, "call": 2, "profile": "rw", "seen": "-W+", "ms": 151.285, "setup_ms": 0}
+{"mode": "fresh", "trial": 9, "call": 3, "profile": "ro", "seen": "-W-", "ms": 129.294, "setup_ms": 0}
+{"mode": "fresh", "trial": 9, "total_ms": 558.196}

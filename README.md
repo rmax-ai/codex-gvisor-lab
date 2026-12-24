@@ -30,3 +30,7 @@ python3 verify.py
 ```
 
 verify.py checks the recorded results.jsonl by default. Pass replay.jsonl as an argument to check a new run. The temporary server homes and bundles stay outside Git.
+
+## Follow-up
+
+[Permission pools, state leakage and the Bash, gh and MCP policy gateway](pooling/README.md)

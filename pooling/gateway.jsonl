@@ -1,0 +1,17 @@
+{"case": "host-loopback", "result": "blocked"}
+{"case": "shim-close", "result": "blocked"}
+{"case": "shim-view", "status": 200, "upstream": [["issue", 7]], "ms": 40.044}
+{"case": "raw-view", "status": 200, "upstream": [["issue", 7]], "ms": 28.713}
+{"case": "raw-write", "status": 403, "upstream": [], "ms": 42.873}
+{"case": "raw-query", "status": 403, "upstream": [], "ms": 32.756}
+{"case": "raw-header", "status": 403, "upstream": [], "ms": 36.414}
+{"case": "raw-host", "status": 403, "upstream": [], "ms": 41.882}
+{"case": "issue-inbound", "status": 403, "upstream": [["issue", 7]], "ms": 75.39}
+{"case": "mcp-call", "status": 200, "upstream": [["issue_state", 7]], "ms": 40.405}
+{"case": "mcp-method", "status": 403, "upstream": [], "ms": 47.536}
+{"case": "mcp-tool", "status": 403, "upstream": [], "ms": 55.823}
+{"case": "mcp-args", "status": 403, "upstream": [], "ms": 33.022}
+{"case": "mcp-id", "status": 403, "upstream": [], "ms": 97.409}
+{"case": "mcp-batch", "status": 403, "upstream": [], "ms": 43.667}
+{"case": "mcp-duplicate", "status": 403, "upstream": [], "ms": 33.167}
+{"case": "mcp-inbound", "status": 403, "upstream": [["issue_state", 7]], "ms": 53.286}
